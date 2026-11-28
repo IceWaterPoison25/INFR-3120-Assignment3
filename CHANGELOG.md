@@ -1,0 +1,9 @@
+# INFR-3120-Assignment3 Changelog
+
+## v0.0.0 
+### Added
+- Imported the format from project part 1 (and changed accordingly to ensure no copy and paste)
+- Also imported the format from assignment 2 (ejs, css, etc)
+
+### Improvements
+

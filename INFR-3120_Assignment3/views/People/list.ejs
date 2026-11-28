@@ -1,0 +1,42 @@
+<%- include('../partials/header.ejs') %>
+<%- include('../partials/navbar.ejs') %>
+
+<main class="container">
+    <div class="row">
+        <div class="offset-md-1 col-md-9">
+            <h1><%= title %></h1>
+            <a href="/people/add" class="btn btn-primary" role="button">
+                <i class="fas fa-plus-circle"></i> Add Person
+            </a>
+            <br> <br>
+            <table class="table table-bordered table-striped table-hover">
+                <!-- Header Row -->
+                <tr>
+                    <th class="text-center col-2">Name</th>
+                    <th class="text-center col-5">Description</th>
+                    <th class="text-center col-1">Price ($)</th>
+                    <th class="text-center col-1">Edit/Delete</th>
+                </tr>
+                <!-- Columns -->
+                <% for(let count=0; count<Peoplelist.length;count++) { %>
+                    <tr>
+                        <td class="text-center col-2"><%= Peoplelist[count].name %></td>
+                        <td class="text-center col-5"><%= Peoplelist[count].description %></td>
+                        <td class="text-center col-1"><%= Peoplelist[count].price %></td>
+                        <td class="text-center col-1">
+                            <a href="/people/edit/<%= Peoplelist[count]._id %>" 
+                                class="btn btn-primary btn-sm">
+                                <i class="fas fa-pencil-alt"></i> Edit</a>
+                            <a href="/people/delete/<%= Peoplelist[count]._id %>" 
+                                // onclick="___" was brought to you by stackoverflow from user Raghav Rach
+                                class="btn btn-danger btn-sm" onclick="return confirm('Are you sure?')">
+                                <i class="fa-solid fa-trash"></i> Delete</a>
+                        </td>
+                    </tr>
+                <% } %>
+            </table>
+        </div>
+    </div>
+</main>
+
+<%- include('../partials/footer.ejs') %>

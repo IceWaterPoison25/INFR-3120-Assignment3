@@ -1,0 +1,141 @@
+@charset "UTF-8";
+* {
+    /*width 100% + padding #px makes weird looking pages*/
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1B3161;
+    font-family: Verdana, Geneva, Arial, sans-serif;
+    padding: 0px;
+    margin: 0px;
+}
+
+header {
+    background-color: #27468a;
+    color: white;
+    height: 150px;
+    width: 100%;
+    margin: 0px;
+    padding: 40px;
+    float: none;
+}
+
+a {
+    color: white;
+}
+
+article {
+    background-color: #3d6fdb;
+    color: white;
+    width: 100%;
+    margin: 0px;
+    padding: 40px;
+}
+
+#homePageImg img{
+    height: 400px;
+    width: 400px;
+    display: block;
+    margin: 0 auto;
+}
+
+#aboutMeImg img{
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+video {
+    height: auto;
+    width: 400px;
+    padding: 30px;
+    display: block;
+    margin: 0 auto;
+}
+
+h1, h2, h3, h4, p{
+    margin: 10px;
+}
+
+footer {
+    background-color: #27468a;
+    color: white;
+    height: 150px;
+    width: 100%;
+    margin: 0px;
+    padding: 30px;
+    float: none;
+    text-align: center;
+}
+
+#formBox {
+    background: linear-gradient(to bottom, #1B3161 0%, #3d6fdb 100%);
+    border: 5px solid #1B3161;
+    width: 700px;
+    margin: 0 auto;
+}
+#formButton {
+    width: 100px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+#formBox p {
+    margin: 10px;
+}
+#formBox input{
+    width: 100%;
+}
+#formBox textarea{
+    width: 100%;
+}
+
+article::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.box {
+    background: linear-gradient(45deg, #4881ff 0%, #27468a 100%);
+    border: 5px solid #1B3161;
+    width: 550px;
+    float: left;
+    margin: 20px;
+}
+.box img {
+    width: 500px;
+    height: 350px;
+    display: block;
+    margin: 0 auto;
+}
+.box:hover {
+    transform: scale(1.1);
+}
+
+
+/*Lines 119 to 135 are Code provided by Chat-GPT see README.md [1] for more*/
+.custom-navbar {
+    background-color: #27468a;
+}
+
+.custom-navbar .navbar-brand, .custom-navbar .nav-link {
+    color: #ffffff;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #4881FF;
+}
+
+.custom-navbar .nav-link.active {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: large;
+}
+
+/*Lines 138 to 140 are Code provided by Chat-GPT see README.md [2] for more*/
+.social-links{
+    text-decoration: none;
+}
