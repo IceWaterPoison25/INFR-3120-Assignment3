@@ -1,4 +1,8 @@
 # INFR-3120-Assignment3 Changelog
+## v1.0.1
+### Added
+- Added the project plan word document criteria into the repository
+
 ## v1.0.0
 ### Added
 - Some comments and their respective notes in README.md
