@@ -41,7 +41,8 @@ router.post('/add', async(req,res,next)=>{
         let newPeople = People({
             "name": req.body.name,
             "description": req.body.description,
-            "price": req.body.price
+            "price": req.body.price,
+            "email": req.body.email
         });
         People.create(newPeople).then(()=>{
             res.redirect('/people')
@@ -75,7 +76,8 @@ router.post('/edit/:id', async(req,res,next)=>{
             "_id":id,
             "name": req.body.name,
             "description": req.body.description,
-            "price": req.body.price
+            "price": req.body.price,
+            "email": req.body.email
         })
         People.findByIdAndUpdate(id, updatedPeople).then(()=>{
             res.redirect('/people')

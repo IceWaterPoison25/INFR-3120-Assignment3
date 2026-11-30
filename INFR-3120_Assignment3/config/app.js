@@ -1,3 +1,5 @@
+require('dotenv').config();
+
 let createError = require('http-errors');
 let express = require('express');
 let path = require('path');
@@ -13,13 +15,13 @@ const { title } = require('process');
 let app = express();
 
 const mongoose = require('mongoose');
-let DB = require('./db');
-mongoose.connect(DB.URI);
-let mongoDB = mongoose.connection;
-mongoDB.on('error',console.error.bind(console,'Connection Error'))
-mongoDB.once('open',()=> {
-  console.log('Connected to your local MongoDB')
-});
+mongoose.connect(process.env.MONGODB_URI)
+  .then(()=> {
+    console.log("Connected to MongoDB!");
+  })
+  .catch((err)=> {
+    console.log("MongoDB connection error:", err);
+  })
 
 // view engine setup
 app.set('views', path.join(__dirname, '../views'));

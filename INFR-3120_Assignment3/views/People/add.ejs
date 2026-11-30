@@ -1,37 +1,44 @@
-<%- include('../partials/header.ejs') %>
+<%- include('../partials/newHeader.ejs') %>
 <%- include('../partials/navbar.ejs') %>
 
-<!-- responsible for adding information to the database-->
-<div class="container">
-    <div class="row">
-        <div class="offset-md-3 col-md-6">
-            <h1><%= title %></h1>
-            <form class="form" method="post">
-                <div class="form-group">
-                    <label for="nameTextField">Person</label>
-                    <input type="text" class="form-control" id="nameTextField"
-                        placeholder="Enter the Name of the person" name="name" required>
-                </div>
-                <div class="form-group">
-                    <label for="descriptionTextField">Description</label>
-                    <textarea type="text" class="form-control" id="descriptionTextField"
-                        placeholder="Enter the Description of the person" name="description"
-                        required></textarea>
-                </div>
-                <div class="form-group">
-                    <label for="priceTextField">Price</label>
-                    <input type="number" step="0.01" class="form-control" id="priceTextField"
-                        placeholder="Enter the Price of the person" name="price" required>
-                </div> <br>
-                <button class="btn btn-primary" type="submit">
-                    <i class="fas fa-edit"></i> Submit
-                </button>
-                <a href="/person" class="btn btn-warning">
-                    <i class="fas fa-undo"></i> Cancel
-                </a>
-            </form>
+<article>
+    <!-- responsible for adding information to the database-->
+    <div class="container">
+        <div class="row">
+            <div class="offset-md-3 col-md-6">
+                <h1 class="custom-txt">Add a Client</h1>
+                <form class="form" method="post">
+                    <div class="form-group">
+                        <label for="nameTextField">Name of Client</label>
+                        <input type="text" class="form-control" id="nameTextField"
+                            placeholder="Enter the Name of the client" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="descriptionTextField">Description of Client</label>
+                        <textarea type="text" class="form-control" id="descriptionTextField"
+                            placeholder="Enter the Description of the client" name="description"
+                            required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="priceTextField">Price of Client ($)</label>
+                        <input type="number" step="0.01" class="form-control" id="priceTextField"
+                            placeholder="Enter the Price of the client" name="price" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="emailTextField">Email of Client</label>
+                        <input type="email" step="0.01" class="form-control" id="emailTextField"
+                            placeholder="Enter the Email of the client" name="email" required>
+                    </div> <br>
+                    <button class="btn btn-custom-btn" type="submit">
+                        <i class="fas fa-edit"></i> Submit
+                    </button>
+                    <a href="/people" class="btn btn-custom-btn">
+                        <i class="fas fa-undo"></i> Cancel
+                    </a>
+                </form>
+            </div>
         </div>
     </div>
-</div>
+</article>
 
 <%- include('../partials/footer.ejs') %>

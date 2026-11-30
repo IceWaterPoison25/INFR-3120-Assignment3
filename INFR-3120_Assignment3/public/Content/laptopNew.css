@@ -1,0 +1,65 @@
+.custom-navbar {
+    background-color: #27468a;
+}
+
+.custom-navbar .navbar-brand, .custom-navbar .nav-link {
+    color: #ffffff;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #4881FF;
+}
+
+.custom-navbar .nav-link.active {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: large;
+}
+
+.social-links{
+    text-decoration: none;
+    color: white;
+}
+
+.btn-custom-btn {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: #27468a;
+    --bs-btn-hover-color: #4881FF;
+    --bs-btn-hover-bg: #27468a;
+}
+
+.custom-table {
+    --bs-table-bg: #3d6fdb;
+    --bs-table-color: #ffffff;
+    --bs-table-border-color: #27468a;
+}
+
+.custom-txt {
+    text-align: center;
+}
+
+body {
+    background-color: #1B3161;
+    font-family: Verdana, Geneva, Arial, sans-serif;
+    padding: 0px;
+    margin: 0px;
+}
+
+footer {
+    background-color: #27468a;
+    color: white;
+    height: 150px;
+    width: 100%;
+    margin: 0px;
+    padding: 30px;
+    float: none;
+    text-align: center;
+}
+
+article {
+    background-color: #3d6fdb;
+    color: white;
+    width: 100%;
+    margin: 0px;
+    padding: 40px;
+}
