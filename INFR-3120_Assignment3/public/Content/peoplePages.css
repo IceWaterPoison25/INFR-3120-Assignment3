@@ -21,6 +21,7 @@
     color: white;
 }
 
+/*Lines 25-36 was brought by Gemini see README.md [2] for more*/
 .btn-custom-btn {
     --bs-btn-color: #ffffff;
     --bs-btn-bg: #27468a;

@@ -15,6 +15,7 @@ const { title } = require('process');
 let app = express();
 
 const mongoose = require('mongoose');
+/*Lines 19-25 was from CHATGPT see README.md [1] for more*/
 mongoose.connect(process.env.MONGODB_URI)
   .then(()=> {
     console.log("Connected to MongoDB!");

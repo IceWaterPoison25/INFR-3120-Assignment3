@@ -1,4 +1,10 @@
 # INFR-3120-Assignment3 Changelog
+## v1.0.0
+### Added
+- Some comments and their respective notes in README.md
+
+### Improvements
+- Changes laptopNew.css to peoplePages.css as there are no new mobile and tablet css files
 
 ## v0.9.0
 ### Added
